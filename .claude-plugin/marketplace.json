@@ -1,0 +1,12 @@
+{
+  "name": "env-align-marketplace",
+  "description": "Marketplace for the env-align skill: secret-safe .env / .env.example alignment.",
+  "owner": { "name": "andriyvl" },
+  "plugins": [
+    {
+      "name": "env-align",
+      "source": "./",
+      "description": "Align .env files with their .env.example template — without the agent ever reading a single secret value."
+    }
+  ]
+}

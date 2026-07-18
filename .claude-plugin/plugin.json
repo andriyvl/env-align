@@ -1,0 +1,10 @@
+{
+  "name": "env-align",
+  "displayName": "Env Align",
+  "description": "Align .env files with their .env.example template — without the agent ever reading a single secret value.",
+  "author": { "name": "andriyvl" },
+  "homepage": "https://github.com/andriyvl/env-align",
+  "repository": "https://github.com/andriyvl/env-align",
+  "license": "MIT",
+  "keywords": ["env", "dotenv", "secrets", "security", "skill"]
+}
