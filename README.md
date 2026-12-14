@@ -123,4 +123,4 @@ python3 -m unittest discover tests
 
 ## License
 
-[MIT](LICENSE) · Made by [Andriy Viychuk](https://devviy.com)
+[MIT](LICENSE) · Built by [devviy.com](https://devviy.com)

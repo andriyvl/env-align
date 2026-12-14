@@ -2,7 +2,7 @@
   "name": "env-align-marketplace",
   "description": "Marketplace for the env-align skill: secret-safe .env / .env.example alignment.",
   "owner": {
-    "name": "Andriy Viychuk",
+    "name": "devviy.com",
     "url": "https://devviy.com"
   },
   "plugins": [
